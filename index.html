@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">
+                <span class="icon">✓</span>
+                Todo App
+            </h1>
+            <p class="subtitle">Stay organized and productive</p>
+        </header>
+
+        <main class="main">
+            <form class="add-todo-form" id="addTodoForm">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="todoInput" 
+                        class="todo-input" 
+                        placeholder="What needs to be done?"
+                        maxlength="200"
+                        required
+                    >
+                    <button type="submit" class="add-btn" aria-label="Add todo">
+                        <span class="plus-icon">+</span>
+                    </button>
+                </div>
+            </form>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+
+            <div class="todo-list-container">
+                <ul class="todo-list" id="todoList">
+                    <!-- Todos will be dynamically added here -->
+                </ul>
+                <div class="empty-state" id="emptyState">
+                    <div class="empty-icon">📝</div>
+                    <h3>No todos yet</h3>
+                    <p>Add a todo above to get started!</p>
+                </div>
+            </div>
+
+            <footer class="todo-footer" id="todoFooter">
+                <span class="todo-count" id="todoCount">0 items left</span>
+                <button class="clear-completed" id="clearCompleted">Clear completed</button>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
